@@ -91,10 +91,10 @@ Add a second sentence only for an action or a limit that the reader needs. To te
 
 - Weak: `Reference number for support.`
 - Direct: `Reference`
-- Weak: `A declined transaction may incur a fee. Repeated declines can freeze the card, so do not keep retrying.`
-- Direct: `A decline may incur a fee, and repeated declines can freeze the card.`
+- Weak: `Your changes have been saved successfully. You can now continue.`
+- Direct: `Changes saved`
 
-Keep every amount, deadline, irreversible effect, and recovery step.
+Keep every amount, deadline, irreversible effect, warning, and recovery step.
 
 ## Limit visual emphasis
 

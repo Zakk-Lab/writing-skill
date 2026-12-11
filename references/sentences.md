@@ -65,6 +65,37 @@ Keep a three-item list when the set is real and each item is defined or measured
 
 Delete recap openings such as `In conclusion`, `In summary`, and `Ultimately` when the paragraph repeats earlier claims. Add a final section only when it gives a new decision, next action, or unresolved limit.
 
+## Remove staged and templated prose
+
+Adapted from [humanizer](https://github.com/blader/humanizer) (MIT). One sighting of the first four justifies an edit. The others need a second tell in the same passage. Change the shape, not only the word, and keep every fact, number, name, and condition.
+
+| Pattern | Watch for | Edit |
+| --- | --- | --- |
+| Closer that repeats | `That is the real win.`, `That distinction matters.` | Delete it. |
+| Deep saying | `at its core`, `the real question is`, `X is the language of Y` | State the specific claim. |
+| Staged run-up | `Let's dive in`, `Here's what you need to know`, `The hard part is` | Start with the point. |
+| Arguing with no one | `To be clear`, `This isn't about`, `A tempting approach would be` | Delete it unless someone said it. |
+| Repeated opening | Several sentences with one subject | Merge them. |
+| Stacked qualifiers | `could potentially`, `might arguably` | Keep one, and only with a source. |
+| Vague relation | `associated with`, `connected to`, `linked to` | Name the relation. |
+| Shallow `-ing` tail | `, highlighting`, `, ensuring`, `, reflecting` | Delete it or state the effect. |
+| Borrowed authority | `experts argue`, `industry reports` | Name the source or delete the claim. |
+| Long verb for `is` or `has` | `serves as`, `boasts`, `features` | Use `is` or `has`. |
+| Heading repeated | A first sentence that restates its heading | Delete it. |
+| Text about the text | `This section covers`, `The table below compares` | Start with the subject. |
+| Known background | A reply that restates the problem before the decision | Answer first. Add only the fact the reader lacks. |
+
+## Say it once, in one sentence
+
+Add a second sentence only for an action or a limit that the reader needs. To test a word, delete it. Restore it only if the meaning changed.
+
+- Weak: `Reference number for support.`
+- Direct: `Reference`
+- Weak: `A declined transaction may incur a fee. Repeated declines can freeze the card, so do not keep retrying.`
+- Direct: `A decline may incur a fee, and repeated declines can freeze the card.`
+
+Keep every amount, deadline, irreversible effect, and recovery step.
+
 ## Limit visual emphasis
 
 Two or more consecutive paragraphs or list items that begin with bold labels form a bold wall. Convert them to descriptive headings, a table with meaningful columns, or plain sentences.
@@ -81,3 +112,4 @@ Do not put Emoji in headings. Name the task or subject instead.
 - [Wikipedia: signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
 - [no-slop](https://github.com/Byk3y/no-slop)
 - [slop-gate](https://github.com/hwajongpark/slop-gate)
+- [humanizer](https://github.com/blader/humanizer)

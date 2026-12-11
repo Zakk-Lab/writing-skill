@@ -44,6 +44,8 @@ Prefer active voice when the actor matters. Use passive voice when the actor is 
 Use imperative verbs for instructions and commit subjects.
 Put a condition before the action it limits.
 Delete introductions, transitions, and conclusions that add no fact or action.
+Say it in one sentence when one is enough. Delete a word and restore it only if the meaning changed.
+Remove staged prose: run-ups, repeated closers, sayings, and answers to objections no one made.
 See [sentence patterns](references/sentences.md).
 
 ## Control vocabulary

@@ -15,10 +15,12 @@ a task arrives
  │                 (this skill) / workflow (zakk-workflow)
  ├─ one change (fix, feature, documentation, skill change)
  │    └─▶ zakk-maintain
- │          ├─ 1. Write the plan as a file ──approve──▶ another mind
- │          ├─ 2. Write a specification from the approved plan ──dispatch──▶ dispatch --engine omp | codex | opencode
- │          ├─ 3. Judge the diff ──▶ zakk-review; reviewer performs ablation, gates, and differential checks;
- │          │   then dispatch an uninformed cold reader
+ │          ├─ 1. Check project requirements. Before coding, get a one-page design reviewed only for
+ │          │   reinterpreting stored state, retiring a money path, turning reporting into enforcement,
+ │          │   or swapping service artifacts.
+ │          ├─ 2. Specify the work and dispatch the writer ──▶ dispatch --engine omp | codex | opencode
+ │          ├─ 3. One independent reviewer cold-reads the whole diff and runs applicable ablation,
+ │          │   gates, and differential checks ──▶ zakk-review
  │          └─ 4. Land and report ──▶ zakk-workflow (branch, commit, pull request, completion report)
  ├─ any Chinese ──▶ chinese-skill (cross-cutting: every skill reads it; reread after compaction,
  │                  restoration, or task switching)

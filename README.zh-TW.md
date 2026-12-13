@@ -14,9 +14,10 @@ Writing Skill 為程式開發 agent 提供可執行的英文與 Markdown 寫作�
  │              └─ 必出三份文件：設計語言(web-ui) / 架構(本份) / 工作流(zakk-workflow)
  ├─ 一次改動（修復、小功能、文件、skill 改動）
  │    └─▶ zakk-maintain
- │          ├─ 1 計劃寫成檔案 ──送審──▶ 另一個頭腦
- │          ├─ 2 按批准的計劃寫說明書 ──派工──▶ dispatch --engine omp | codex | opencode
- │          ├─ 3 判 diff ──▶ zakk-review ；審者自己做消融、門禁、對拍 ；再派一個沒看過計劃的冷讀
+ │          ├─ 1 核對專案驗收條件。只有四類改動在編碼前送審一頁設計：
+ │          │   重新解釋已存狀態、停用資金路徑、把報告改為強制執行、更換服務部署產物
+ │          ├─ 2 寫說明書並派作者實施 ──▶ dispatch --engine omp | codex | opencode
+ │          ├─ 3 一名獨立審者冷讀整份 diff，執行適用的消融、門禁和對拍 ──▶ zakk-review
  │          └─ 4 落倉與報告 ──▶ zakk-workflow（分支、提交、合併請求、完成報告）
  ├─ 任何中文 ──▶ chinese-skill（橫切：每份都讀，壓縮、恢復、切換任務後重讀）
  └─ 任何英文正文 ──▶ writing-skill（橫切：README、docs、註釋、提交、PR、issue）

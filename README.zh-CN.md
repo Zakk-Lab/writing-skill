@@ -16,7 +16,7 @@ Writing Skill 为编程 agent 提供可执行的英文与 Markdown 写作规范�
  │    └─▶ zakk-maintain
  │          ├─ 1 核对项目验收条件。只有四类改动在编码前送审一页设计：
  │          │   重新解释已存状态、停用资金路径、把报告改为强制执行、更换服务部署产物
- │          ├─ 2 写说明书并派作者实施 ──▶ dispatch --engine omp | codex | opencode
+ │          ├─ 2 写说明书并派作者实施 ──▶ dispatch --engine hanu (default) | codex | opencode
  │          ├─ 3 一名独立审者冷读整份 diff，执行适用的消融、门禁和对拍 ──▶ zakk-review
  │          └─ 4 落仓与报告 ──▶ zakk-workflow（分支、提交、合并请求、完成报告）
  ├─ 任何中文 ──▶ chinese-skill（横切：每份都读，压缩、恢复、切换任务后重读）

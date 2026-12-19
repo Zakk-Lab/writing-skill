@@ -15,9 +15,9 @@ a task arrives
  │                 (this skill) / workflow (zakk-workflow)
  ├─ one change (fix, feature, documentation, skill change)
  │    └─▶ zakk-maintain
- │          ├─ 1. Check project requirements. Before coding, get a one-page design reviewed only for
- │          │   reinterpreting stored state, retiring a money path, turning reporting into enforcement,
- │          │   or swapping service artifacts.
+ │          ├─ 1. Check project requirements. A back-end change or a swapped service
+ │          │   artifact starts with a one-page plan: several agents review it and the maintainer
+ │          │   approves it before any code.
  │          ├─ 2. Specify the work and dispatch the writer ──▶ dispatch --engine hanu (default) | codex | opencode
  │          ├─ 3. One independent reviewer cold-reads the whole diff and runs applicable ablation,
  │          │   gates, and differential checks ──▶ zakk-review
